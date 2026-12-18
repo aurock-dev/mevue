@@ -63,3 +63,14 @@ body {
     color: transparent;
     width: max-content;
 }
+
+.purpleGradient{
+    background: var(--gradient-white-purple);
+}
+
+.purpleGradientText{
+    background: var(--gradient-purple-black);
+    background-clip: text;
+    color: transparent;
+    width: max-content;
+}
