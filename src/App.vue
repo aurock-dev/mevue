@@ -24,6 +24,11 @@ onMounted(async () => {
                 <div>Match-3-ish web game. Inspired by old mobile game DungeonRaid main gameplay, with added real roguelike/lite flavor.</div>
                 <div class="tagsWrapper"><span>VueJS</span><span>Web</span></div>
             </div>
+            <div class="card purpleGradient" @click="openLink('https://babeled.aurock.dev')">
+                <h3 class="purpleGradientText">Babeled</h3>
+                <div>Daily language-guessing game: one sentence, a new language every day.</div>
+                <div class="tagsWrapper"><span>VueJS</span><span>Web</span></div>
+            </div>
             <p>With a "kind-of usable" version: </p>
             <div class="card greenGradient" @click="openLink('https://guesstify.aurock.dev')">
                 <h3 class="greenGradientText">Guesstify</h3>
